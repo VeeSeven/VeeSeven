@@ -11,10 +11,10 @@ I focus on building deterministic systems in a non-deterministic world. I lean t
 *Upload PDFs and have intelligent conversations with your documents — powered by AWS Bedrock, deployed on EC2, with session-isolated S3 storage.*
 
 **Tech Stack**
-React + Vite | FastAPI | AWS Bedrock (Llama 4 Scout + Titan Embeddings V2) | ChromaDB | Amazon S3 | Docker | AWS EC2
+React + Vite | FastAPI | AWS Bedrock (Nova 2 Lite + Titan Embeddings V2) | ChromaDB | Amazon S3 | Docker | AWS EC2
 
 **Engineering Highlights**
-- Migrated from local Ollama setup to AWS Bedrock — swapping nomic-embed-text for Titan Embeddings V2 and Llama 3.2 for Meta Llama 4 Scout 17B.
+- Migrated from local Ollama setup to AWS Bedrock — swapping nomic-embed-text for Titan Embeddings V2 and Llama 3.2 for Amazon Nova 2 Lite.
 - Session-based document isolation ensures each user only queries their own uploaded PDFs.
 - Async background processing pipeline with status polling — frontend waits for full embedding before firing initial query.
 - S3 integration for persistent, scalable PDF storage replacing local Docker volumes.
